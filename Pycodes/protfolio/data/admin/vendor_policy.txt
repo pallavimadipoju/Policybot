@@ -1,0 +1,13 @@
+VENDOR MANAGEMENT POLICY (ADMIN ONLY)
+
+1. Vendor Selection: For any purchase above 1 lakh rupees, at least 3 quotations must be collected. The vendor is chosen based on price, quality and past performance.
+
+2. Vendor Onboarding: New vendors must submit company registration, GST certificate, PAN and bank details. Finance verifies all documents before the vendor is added to the system.
+
+3. Contracts: All contracts above 5 lakh rupees must be reviewed by the Legal team and signed by an authorised signatory. Contracts are reviewed every year before renewal.
+
+4. Payment Terms: Standard payment terms are 30 days from invoice date. Early payment discounts should be negotiated wherever possible. Advance payments above 20 percent need Finance Head approval.
+
+5. Vendor Review: Key vendors are rated every 6 months on delivery, quality and support. Vendors with a rating below 3 out of 5 are put on notice and may be replaced.
+
+6. Data Sharing: Vendors who handle company data must sign a Non-Disclosure Agreement and follow the company security policy.
